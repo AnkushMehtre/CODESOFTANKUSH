@@ -8,8 +8,8 @@ class Student
      BufferedReader br=new BufferedReader(new InputStreamReader(System.in));
     public void databaseConnectivity()
     {
-        String user="root";
-        String pass="abhi@123";
+        String user="your_password";
+        String pass="database name";
         try 
         {
            Class.forName("com.mysql.cj.jdbc.Driver");
