@@ -5,7 +5,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 class Account
 {
-    String name="Ankush Mehtre";//default Account holder
+    String name="ABC";//default Account holder
     int acc_no=456789165;//default account number
     double balance=100000;//default balance
     
